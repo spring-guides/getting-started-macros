@@ -1,11 +1,13 @@
 :linkattrs:
 
 ifndef::java_version[:java_version: 17]
+ifndef::gradle_version[:gradle_version: 7.5+]
+ifndef::maven_version[:maven_version: 3.5+]
 
 * About 15 minutes
 * A favorite text editor or IDE
 * https://www.oracle.com/java/technologies/downloads/[Java {java_version}] or later
-* https://gradle.org/install/[Gradle 7.5+] or https://maven.apache.org/download.cgi[Maven 3.5+]
+* Use the project's Gradle wrapper (`./gradlew`) or Maven wrapper (`./mvnw`) when available. For a local installation, use https://gradle.org/install/[Gradle {gradle_version}] or https://maven.apache.org/download.cgi[Maven {maven_version}].
 * You can also import the code straight into your IDE:
 ** link:/guides/gs/sts[Spring Tool Suite (STS)]
 ** link:/guides/gs/intellij-idea/[IntelliJ IDEA]
